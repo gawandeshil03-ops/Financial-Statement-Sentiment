@@ -299,12 +299,14 @@ If you only want to inspect the included experiment results, open `p5_ModelCompa
 - Benchmark FinBERT or another finance-domain transformer.
 - Add experiment tracking and deterministic configuration.
 - Create automated tests for Item 7 extraction and sentence parsing.
-- Build an interactive dashboard for company-, sector-, and time-level sentiment trends.
-
-
 
 
 ---
+
+## Portfolio Contact
+
+**Shil Gawande**  
+[LinkedIn](https://www.linkedin.com/in/shilgawande2004) · [GitHub](https://github.com/gawandeshil03-ops) · [+91 9172937014](tel:+919172937014)
 
 <div align="center">
 
